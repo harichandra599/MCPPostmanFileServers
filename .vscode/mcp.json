@@ -1,0 +1,21 @@
+{
+	"servers": {
+		"postman-api": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"index.js",
+				"mcp"
+			],
+		},
+		"filesystem": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@modelcontextprotocol/server-filesystem",
+				"C:\\Users\\admin\\Postman\\mcp-servers\\mcp-pmmcp-RdlNdkGo"
+			]
+		}
+	}
+}

@@ -1,0 +1,14 @@
+{
+    "mcp": {
+        "servers": {
+            "postman-api": {
+                "command": "node",
+                "args": [
+                    "index.js",
+                    "mcp"
+                ],
+            },
+        }
+    },
+    
+}
